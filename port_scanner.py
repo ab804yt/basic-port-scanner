@@ -29,3 +29,4 @@ for port in [21, 22, 80, 443, 8080]:
         break
 
 print("\nScan completed!")
+input("\nPress Enter to exit...")
